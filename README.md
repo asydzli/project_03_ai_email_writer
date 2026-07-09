@@ -1,50 +1,58 @@
 # Project 03 - AI Email Writer
 
-## Deskripsi
+AI Email Writer adalah aplikasi Streamlit untuk membuat draft email berdasarkan penerima, pengirim, tujuan email, dan gaya bahasa. Project ini menggunakan Google Gemini API melalui package `google-genai`.
 
-AI Email Writer adalah aplikasi web sederhana yang membantu pengguna membuat email menggunakan Google Gemini AI.
+## Fitur
 
----
+- Input nama penerima
+- Input nama pengirim
+- Input tujuan email
+- Pilihan gaya bahasa
+- Pilihan panjang email
+- Validasi input
+- Error handling saat API gagal
+
+## Teknologi
+
+- Python 3.13+
+- Streamlit
+- Google Gemini API (`google-genai`)
+- python-dotenv
+- VS Code
+- Virtual Environment
 
 ## Cara Menjalankan
 
-Masuk ke folder project.
+1. Buat virtual environment.
 
 ```bash
-cd project_03_ai_email_writer
+python -m venv venv
 ```
 
-Jalankan aplikasi.
+2. Aktifkan virtual environment.
+
+```bash
+venv\Scripts\activate
+```
+
+3. Install dependency.
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Buat file `.env` berdasarkan `.env.example`, lalu isi API key Gemini.
+
+```env
+GEMINI_API_KEY=YOUR_API_KEY
+```
+
+5. Jalankan aplikasi.
 
 ```bash
 streamlit run app.py
 ```
 
----
+## Catatan
 
-## Fitur
-
-- Generate email otomatis
-- Pilihan gaya email
-- Input penerima
-- Input tujuan email
-- Menggunakan Google Gemini AI
-
----
-
-## Skill
-
-- Streamlit
-- Google Gemini API
-- Prompt Engineering
-- AI Content Generation
-
----
-
-## Challenge
-
-- Download DOCX
-- Download PDF
-- Copy Email
-- Generate Subject
-- Pilihan Bahasa
+Jangan upload file `.env` ke repository. File tersebut sudah masuk ke `.gitignore`.
